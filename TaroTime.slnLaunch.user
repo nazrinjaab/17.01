@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Presentation\\TaroTime.API\\TaroTime.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Presentation\\TaroTime.MVC\\TaroTime.MVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
